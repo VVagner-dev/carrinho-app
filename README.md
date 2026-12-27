@@ -69,8 +69,8 @@ Abra http://localhost:5173 e entre com qualquer nome e o código que está em `.
 
 `npm run teste` roda os testes e `npm run tipos` confere os tipos. Os dois funcionam sem conta na Cloudflare.
 
-## Direitos
+## Licença
 
-O código está aqui para leitura e avaliação. Todos os direitos reservados.
+O código está sob a [licença MIT](LICENSE).
 
 As fotos de produtos nas imagens são de domínio público ou CC0: [cadeira](https://commons.wikimedia.org/wiki/File:Leather_executive_chair.jpg), [mochila](https://commons.wikimedia.org/wiki/File:Wenger_backpack.jpg), [abajur](https://www.flickr.com/photos/190770594@N02/51305584122) e [panela](https://wordpress.org/photos/photo/1106adfe7f/).
