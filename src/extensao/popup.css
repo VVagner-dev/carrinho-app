@@ -1,0 +1,28 @@
+/* O navegador limita a janela da extensão a 600px de altura. */
+/* A janela se ajusta ao conteúdo: a largura precisa ser fixa, nunca relativa à tela (vw, %). */
+html { width: 400px; overflow-x: hidden; scrollbar-width: thin; }
+body { width: 400px; }
+.campo, .botao, .escolha span { height: 44px; min-height: 44px; }
+.campo-rotulado { gap: 4px; font-size: 14px; }
+.campo-rotulado input { font-size: 16px; }
+.escolha legend { padding-bottom: 4px; font-size: 14px; }
+.entrada { min-height: 0; }
+.entrada-topo { padding: 8px 20px; }
+.entrada-topo .logo { zoom: 0.9; }
+.entrada-topo .marca { width: 100%; font-size: 24px; line-height: 32px; }
+.entrada-topo .marca h1 { font-size: 24px; line-height: 32px; }
+.formulario { padding: 12px 20px; gap: 11px; overflow: visible; }
+.lido { display: flex; align-items: flex-end; gap: 14px; }
+.lido .campo-rotulado { flex: 1; }
+.lido .campo input { font: 800 22px/1 var(--titulo); letter-spacing: -0.02em; }
+.destinos ul { height: 146px; overflow-y: auto; scrollbar-width: thin; }
+.destinos li { border-bottom: 1px solid var(--linha); }
+.destinos label:not(.campo) { position: relative; display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 0 6px 0 3px; cursor: pointer; }
+.destinos input[type='radio'] { position: absolute; opacity: 0; }
+.destinos strong { flex: 1; min-width: 0; }
+.destinos :checked + .marcador { background: var(--verde); border-color: var(--verde); color: var(--sobre-verde); }
+.destinos :focus-visible + .marcador { outline: 3px solid var(--texto); outline-offset: 2px; }
+.salvar .erro:empty { display: none; }
+.salvar { position: sticky; bottom: 0; display: grid; gap: 8px; margin: 0 -20px -12px; padding: 10px 20px 12px; background: var(--fundo); border-top: 1px solid var(--linha); }
+.recado { display: grid; justify-items: start; gap: 12px; padding: 24px 20px; }
+.recado h2 { font-size: 26px; line-height: 30px; }

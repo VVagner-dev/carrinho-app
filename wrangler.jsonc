@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "carrinho",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    // "local" mantém os dados de teste deste computador separados do banco publicado.
+    { "binding": "DB", "database_name": "carrinho", "database_id": "00000000-0000-0000-0000-000000000000", "preview_database_id": "local", "migrations_dir": "migrations" }
+  ],
+  // Também no computador a IA roda na Cloudflare e gasta a mesma cota grátis.
+  "ai": { "binding": "AI", "remote": true },
+  "triggers": { "crons": ["17 * * * *"] }
+}

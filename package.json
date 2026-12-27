@@ -1,0 +1,34 @@
+{
+  "name": "carrinho",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "npm run banco:local && vite --port 5173 --strictPort",
+    "build": "npm run tipos && vite build",
+    "tipos": "tsc -p tsconfig.json && tsc -p tsconfig.worker.json",
+    "teste": "vitest run --config vitest.config.ts",
+    "banco:local": "wrangler d1 migrations apply carrinho --local",
+    "final": "npm run banco:local && vite build && vite preview --port 4173 --strictPort",
+    "extensao": "npm run tipos && vite build --config vite.extensao.config.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^6.0.1",
+    "@fontsource-variable/instrument-sans": "^6.0.0",
+    "hono": "^5.0.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.72.4",
+    "@cloudflare/workers-types": "^5.20261223.1",
+    "@types/chrome": "^0.3.10",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.177.0"
+  }
+}
